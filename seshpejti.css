@@ -1,0 +1,38 @@
+.fillimi{
+            position:absolute;
+             width: 1350px;
+            height: 1300px;
+			background-color:#081b27;
+}
+.p{
+position: absolute;
+  width: 100%;
+  padding: 15px;
+  font-size: 20px;
+letter-spacing:2px;}
+.p2{
+	font-size:28px;
+}
+.container{
+width:100%;
+max-width:1100px;
+margin:0 auto;
+}
+.clearfix{
+clear:both;
+}
+.but-box{
+float:right;
+padding-top:80px;
+}
+.box1{
+width:23.1%;
+float:left;
+margin:5px;
+color:white;
+}
+.box1 img{
+width:100%;
+border-radius:10px;
+
+}

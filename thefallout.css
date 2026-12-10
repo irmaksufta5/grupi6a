@@ -1,0 +1,53 @@
+.Rezervimi{
+	position:absolute;
+	padding:50px;
+	bottom:0px;
+top:-40px;
+right:40px;
+font-size:25px;
+color:white;
+.fillimi{
+	background-color:gray;
+            position:absolute;
+             width: 10px;
+            height: 10px;
+}
+body {
+  font-family: Arial, sans-serif;
+  width:400px;
+  font-size:10px;
+}
+
+input[type="text"],
+input[type="data"],
+input[type="email"],
+input[type="tel"],
+input[type="number"] {
+  width: 250px;
+  height:25px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+
+input:invalid {
+  border-color: #dc3545;
+}
+
+}
+
+.fillimi{
+	background-color:#081B27;
+            position:absolute;
+             width: 100%;
+            height: 100%;
+}
+.box3{margin-top:30px;
+padding-left:80px;
+}
+.bg{
+	color:white;
+font-size:20px;
+padding-left:50px;}

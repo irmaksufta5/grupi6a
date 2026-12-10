@@ -1,0 +1,164 @@
+*{
+margin:0px;
+padding:0px;
+font-family:"Catamaran",sans-serif;
+}
+.container{
+width:100%;
+max-width:1100px;
+margin:0 auto;
+}
+.clearfix{
+clear:both;
+}
+.banner{
+background:url(image/p17.jpg);
+height:110vh;
+background-size:100% 100%;
+}
+.content-container{
+position:absolute;
+left:0px;
+right:0px;
+bottom:0px;
+color:#fff;
+padding-left:100px;
+padding-bottom:40px;
+background-image:linear-gradient(180deg,transparent,rgba(0,0,0,0.9));
+}
+.title{
+max-width:90%;
+margin-top:10px;
+margin-bottom:10px;
+color:rgb(255, 255, 255);
+font-size:70px;
+line-height:65px;
+font-weight:800;
+}
+.an{color:white;padding-left:25px;}
+
+.highlight{
+background-color:#120827;
+padding-top:100px;
+padding-bottom:110px;
+}
+.nav{
+float:right;
+margin-top:-8px;
+}
+.nav ul li{
+list-style:none;
+float:left;
+padding:20px;
+}
+.nav ul li a{
+color:rgba(255, 255, 255, 0.338);
+text-decoration:none;
+font-size:18px;
+color:#899ead;
+}
+.nav ul li a:hover{
+color:rgba(255, 255, 255, 0.338);
+}
+
+.col-div-6{
+width:50%;
+float:left;
+}
+.head2{
+font-size:50px;
+letter-spacing:2px;
+}
+.p1{
+margin-top:10px;
+color:#8ea9bd;
+font-size:22px;
+font-weight:100;
+font-family:system-ui;
+}
+.tab-btn{
+margin-left:15px;
+padding:11px 30px 9px;
+border-radius:40px;
+background-color:#0c2738;
+color:rgba(255, 255, 255, 0.338);
+text-decoration:none;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropbtn {
+  background-color: rgba(255, 255, 255, 0.338);
+  color: #333;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+.dropdown-content a {
+  color: #333;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.dropdown:hover .dropbtn {
+  background-color: #ddd;
+}
+
+.but-box{
+float:right;
+padding-top:80px;
+}
+.box1{
+width:23.1%;
+float:left;
+margin:10px;
+}
+.box1 img{
+width:100%;
+border-radius:10px;
+}
+.p2{
+letter-spacing:1px;
+font-size:20px;
+color:white;
+font-weight:600;
+}
+.tag{
+color:#cad3da;
+text-decoration:none;
+}
+.tag img{
+width:20px!important;
+vertical-align:middle;
+}
+.ban-2{
+background:url(image/p15.jpg);
+background-size:100% 100%;
+height:120vh;
+position:relative;
+}
+.content-container-1{
+position:absolute;
+left:0px;
+right:0px;
+bottom:0px;
+color:#fff;
+padding-left:100px;
+padding-bottom:40px;
+background-image:linear-gradient(180deg,transparent,rgb(8,27,39));
+}
