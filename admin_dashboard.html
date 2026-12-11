@@ -1,18 +1,10 @@
-<?php
-session_start();
-if (!isset($_SESSION['admin_name'])) {
-    header("Location: login.php");
-    exit();
-}
-
-include "db_connecting.php";
-?>
+﻿
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="CSS/admin_dashboard.css">
+    <link rel="stylesheet" type="text/css" href="admin_dashboard.css">
     <title>Admin Dashboard</title>
     
 </head>
@@ -38,8 +30,8 @@ include "db_connecting.php";
         </div>
         <div class="main-content">
             <h2>Welcome to the Admin Dashboard</h2>
-            <p>This is where you can manage our website!</p>
-            <a href="logout.php">Logout</a> 
+            <p>Frontend demo dashboard. Changes are not saved.</p>
+            <a href="index.html">Logout</a> 
         </div>
     </div>
     <footer>

@@ -1,0 +1,32 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADD Movies</title>
+    <link rel="stylesheet" type="text/css" href="addmovies.css">
+</head>
+<body>
+    <h2>Add Movies</h2>
+    <p>Demo only: movies are not saved.</p>
+    <form onsubmit="return false;">
+        <label for="title">Titulli:</label>
+        <input type="text" name="title" required><br>
+
+        <label for="description">PÃ«rshkrimi:</label>
+        <textarea name="description" rows="4" required></textarea><br>
+
+        <label for="release_date">Data e lÃ«shimit:</label>
+        <input type="date" name="release_date" required><br>
+
+        <label for="genre">Zhanri:</label>
+        <input type="text" name="genre" required><br>
+
+        <label for="duration">Kohezgjatja (minuta):</label>
+        <input type="number" name="duration" required><br>
+
+        <button type="submit">Shto Filmin</button>
+    </form>
+</body>
+</html>

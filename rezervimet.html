@@ -1,34 +1,4 @@
-<?php
-include 'db_connecting.php';
-
-$connection;
-
-function __construct (){
-    $conn=new connecting;
-    $this->connection =$conn-> startConnection();
-}
-
-function insertRezervimet ($rezervimet) {
-}
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $film = $_POST['film'];
-    $data = $_POST['data'];
-    $numri_vendeve = $_POST['numri_vendeve'];
-    $emri = $_POST['emri'];
-    $email = $_POST['email'];
-    $telefoni = $_POST['telefoni'];
-
-    $sql = "INSERT INTO rezervimet (film, data, numri_vendeve, emri, email, telefoni) 
-            VALUES ('$film', '$data', '$numri_vendeve', '$emri', '$email', '$telefoni')";
-
-    if ($conn->query($sql) === TRUE) {
-        echo "Rezervimi u krye me sukses!";
-    } else {
-        echo "Gabim gjatë rezervimit: " . $conn->error;
-    }
-}
-
-?>
+﻿
 
 <!DOCTYPE html>
 <html lang="en">
@@ -39,7 +9,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
     <h2>Reserve Movie</h2>
-    <form action="reserve.php" method="post">
+    <p>Demo only: reservations are not saved.</p>
+    <form onsubmit="return false;">
         <label for="film">Film:</label>
         <input type="text" name="film" required>
 
