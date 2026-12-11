@@ -1,69 +1,43 @@
-﻿<html>
-  <head>
-    <link rel="stylesheet" type="text/css" href="thefallout.css"/>
-  </head>
-  <body> 
-  <a href='filmi2.html'class="p2"></p></a></div>
-    <div  class="fillimi">  
-  <div class="clearfix"></div>
-  <br><br>
-  <div class="box3">
-<a><img href src="images/f2.png"></a></div>
-
-<div class="bg">
-<p>"Gjetja e rastesishme e nje libri misterioz bashke me disa disqe,  </p>
-<p> shkaterrim total per familjen qe e gjeti dhe qon ne vrasjen e gjithe personave te poseduar</p>
- <p>shkaktojne nje nga mallkimi i librit, nje mallkim qe nuk mund ta prishe asgje."</p>
-<p style=color:#0086d0;>Filmi fillon:02.07.2023 </p>
-<script>
-    function reserveTicket() {
-      var movie = document.getElementById("movie").value;
-      var date = document.getElementById("date").value;
-      var seats = document.getElementById("seats").value;
-      var name = document.getElementById("name").value;
-      var email = document.getElementById("email").value;
-      var phone = document.getElementById("phone").value;
-
-      if (movie === "" || date === "" || seats === "" || name === "" || email === "" || phone === "") {
-        alert("Ju lutem plotesoni te gjitha fushat e nevojshme!");
-      } else {
-        alert("Bileta juaj u rezervua me sukses, ju lutem lajmerohuni tek arka per marrjen e biletes!");
-      }
-    }
-  </script>
+﻿<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c14">
+  <meta name="description" content="Dy motra ribashkohen në një apartament të ngushtë, por një libër i mallkuar zgjon një forcë të tmerrshme. Një takim familjar shndërrohet në luftë për mbijetesë.">
+  <title>Evil Dead Rise | Cinema-SB</title>
+  <link rel="stylesheet" href="film-details.css">
 </head>
 <body>
-<div class="Rezervimi">
-  <h1 style=color:#0086d0;>Rezervoni nje bilete</h1>
-
-  <label for="movie">Film:</label>
-  <br>
-  <input type="text" id="movie" name="movie" required>
-  <br>
-
-  <label for="date">Data:</label>
-  <br>
-  <input type="date" id="date" name="date" required>
-  <br>
-
-  <label for="seats">Numri i vendeve:</label><br>
-  <input type="number" id="seats" name="seats" required>
-<br>
-
-  <label for="name">Emri:</label><br>
-  <input type="text" id="name" name="name" required>
-<br>
-
-  <label for="email">Email:</label><br>
-  <input type="email" id="email" name="email" required>
-<br>
-
-  <label for="phone">Telefoni:</label><br>
-  <input type="tel" id="phone" name="phone" required>
-<br>
-
-  <button onclick="reserveTicket()">Rezervo tani</button>
-  </div>
-
-  </body>
-  </html>
+  <header class="film-header">
+    <a class="film-brand" href="index.html"><span class="film-brand-mark">C</span> CINEMA-SB</a>
+    <nav aria-label="Navigimi kryesor">
+      <a href="index.html">Filmat</a>
+      <a href="seshpejti.html">Programi 2026</a>
+      <a href="AboutUS.html">Rreth nesh</a>
+    </nav>
+  </header>
+  <main class="film-main">
+    <article class="film-detail">
+      <figure class="film-poster">
+        <img src="images/f2.png" alt="Poster i filmit Evil Dead Rise">
+      </figure>
+      <div class="film-copy">
+        <a class="back-link" href="index.html">← Kthehu te filmat</a>
+        <p class="film-kicker">Horror <span aria-hidden="true">·</span> 2023</p>
+        <h1>Evil Dead Rise</h1>
+        <p class="film-description">Dy motra ribashkohen në një apartament të ngushtë, por një libër i mallkuar zgjon një forcë të tmerrshme. Një takim familjar shndërrohet në luftë për mbijetesë.</p>
+        <div class="film-facts">
+          <div class="film-fact"><span>Viti i filmit</span><strong>2023</strong></div>
+          <div class="film-fact"><span>Shfaqja në Cinema-SB</span><time datetime="2026-12-13">13 dhjetor 2026</time></div>
+        </div>
+        <div class="film-actions">
+          <a class="film-button film-button-primary" href="seshpejti.html#evil-dead-rise">Shiko datën e shfaqjes <span aria-hidden="true">→</span></a>
+          <a class="film-button film-button-secondary" href="index.html#film-list">Katalogu i filmave</a>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="film-footer">© Cinema-SB · Programi i shfaqjeve, dhjetor 2026</footer>
+</body>
+</html>

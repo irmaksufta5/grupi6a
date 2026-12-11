@@ -1,0 +1,72 @@
+:root {
+  color-scheme: dark;
+  --page: #090c14;
+  --panel: #121825;
+  --text: #f5f6fa;
+  --muted: #a4adbd;
+  --accent: #ff5a6e;
+  --line: rgba(255, 255, 255, .09);
+}
+* { box-sizing: border-box; }
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(255, 90, 110, .1), transparent 36%),
+    var(--page);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.65;
+}
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #ffc45c; outline-offset: 4px; }
+.film-header {
+  min-height: 74px;
+  padding: 14px clamp(20px, 6vw, 84px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--line);
+}
+.film-brand { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 850; letter-spacing: .13em; text-decoration: none; }
+.film-brand-mark { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 10px; background: var(--accent); color: #1b080c; font-size: 18px; letter-spacing: 0; }
+.film-header nav { display: flex; gap: 24px; }
+.film-header nav a { color: var(--muted); font-size: 13px; font-weight: 650; text-decoration: none; }
+.film-header nav a:hover { color: var(--text); }
+.film-main { width: min(1120px, calc(100% - 48px)); margin: auto; padding: 64px 0; }
+.film-detail { display: grid; grid-template-columns: minmax(240px, .75fr) minmax(0, 1.25fr); align-items: center; gap: clamp(36px, 8vw, 100px); }
+.film-poster { max-width: 390px; margin: 0; padding: 11px; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.035); box-shadow: 0 28px 70px rgba(0,0,0,.38); }
+.film-poster img { width: 100%; max-height: 570px; display: block; border-radius: 11px; object-fit: cover; }
+.film-copy { max-width: 620px; }
+.back-link { display: inline-block; margin-bottom: 33px; color: var(--muted); font-size: 13px; text-decoration: none; }
+.back-link:hover { color: var(--text); }
+.film-kicker { margin: 0 0 13px; color: #ff9aa6; font-size: 12px; font-weight: 850; letter-spacing: .16em; text-transform: uppercase; }
+.film-copy h1 { margin: 0; font-size: clamp(42px, 6vw, 68px); line-height: 1.02; letter-spacing: -.055em; }
+.film-description { margin: 22px 0 28px; color: #c1c7d2; font-size: 17px; line-height: 1.8; }
+.film-facts { margin: 0 0 28px; padding: 17px 19px; display: flex; flex-wrap: wrap; gap: 24px; border: 1px solid var(--line); border-radius: 13px; background: rgba(255,255,255,.035); }
+.film-fact { display: grid; gap: 3px; }
+.film-fact span { color: var(--muted); font-size: 10px; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
+.film-fact strong, .film-fact time { color: var(--text); font-size: 14px; font-weight: 750; }
+.film-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.film-button { min-height: 47px; padding: 0 18px; display: inline-flex; align-items: center; gap: 10px; border-radius: 999px; font-size: 13px; font-weight: 800; text-decoration: none; transition: transform .18s ease, background .18s ease; }
+.film-button:hover { transform: translateY(-2px); }
+.film-button-primary { background: var(--accent); color: #1b080c; }
+.film-button-primary:hover { background: #ff7485; }
+.film-button-secondary { border: 1px solid var(--line); color: var(--text); }
+.film-button-secondary:hover { background: rgba(255,255,255,.07); }
+.film-footer { padding: 22px 24px; border-top: 1px solid var(--line); color: var(--muted); text-align: center; font-size: 12px; }
+@media (max-width: 700px) {
+  .film-header { align-items: flex-start; flex-direction: column; gap: 13px; }
+  .film-header nav { width: 100%; gap: 18px; overflow-x: auto; }
+  .film-header nav a { flex: 0 0 auto; }
+  .film-main { width: min(100% - 32px, 520px); padding: 36px 0 48px; }
+  .film-detail { grid-template-columns: 1fr; gap: 30px; }
+  .film-poster { width: min(100%, 310px); margin: 0 auto; }
+  .film-poster img { max-height: 440px; }
+  .back-link { margin-bottom: 22px; }
+  .film-description { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
