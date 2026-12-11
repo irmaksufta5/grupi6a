@@ -1,159 +1,126 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" type="text/css" href="Mystyle.css">
-    <title>CINEMA WEBSITE</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c14">
+  <meta name="description" content="Zbulo filma për çdo mbrëmje në Cinema-SB.">
+  <title>Cinema-SB | Filma për çdo mbrëmje</title>
+  <link rel="stylesheet" href="Mystyle.css">
 </head>
 <body>
-    <section class="banner">
-        <div class="container">
-            <div class="content-container">
-                <h1 class="title">Our Movies</h1>
-                <a href="#"><img src="image/p17.jpg" alt="Movie Image"></a>
-                <p><a href="missing.html" class="p1">Reserve our Movies</a></p>
-                <a href="addmovies.html">Add movies</a>
-            </div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Cinema-SB, faqja kryesore">
+      <span class="brand-mark">C</span>
+      <span>CINEMA<span class="brand-accent">-SB</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Navigimi kryesor">
+      <a class="active" href="index.html">Filmat</a>
+      <a href="seshpejti.html">Programi 2026</a>
+      <a href="evente.html">Eventet</a>
+      <a href="AboutUS.html">Rreth nesh</a>
+      <a class="nav-cta" href="contactform.html">Na kontakto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Mbrëmja jote fillon këtu</p>
+        <h1>Filma që të<br><span>mbajnë në ekran.</span></h1>
+        <p class="hero-copy">Nga emocionet e forta te aventurat për gjithë familjen — gjej historinë e radhës për ta shijuar.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#film-list">Zbulo filmat <span aria-hidden="true">→</span></a>
+          <a class="button button-quiet" href="seshpejti.html">Programi i dhjetorit</a>
         </div>
+        <p class="hero-note">Përzgjedhje filmash · Program shfaqjesh 2026</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="image/p17.jpg" alt="">
+        <span class="hero-art-label">ZGJEDHJA E JAVËS</span>
+      </div>
+      <a class="scroll-cue" href="#film-list" aria-label="Shko te filmat">↓</a>
     </section>
-    <header id="myHeader">
-        <div class="container">
-            <div class="nav">
-                <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="evente.html">Evente</a></li>
-                    <li><a href="Registration.html">Regjistrohu ketu</a></li>
-                    <li><a href="contactform.html"> Contact Us</a></li>
-                    <li><a href="AboutUS.html">About Us</a></li>
-                </ul>
-            </div>
+
+    <section class="catalog section-wrap" id="film-list">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Koleksioni ynë</p>
+          <h2>Gjej filmin tënd</h2>
         </div>
-    </header>
-    <section class="highlight">
-        <div class="container">
-            <div class="col-div-6">
-                <h1 class="title head2">Welcome to our site!</h1>
-                <p class="p1">Be sure not to miss these reviews today.</p>
-                <p class="p1">We are here to give you joy. Hope you enjoy it!</p>
-            </div>
-            <div class="col-div-6">
-                <div class="but-box">
-                    <a href="#" class="tab-btn">Se fundi</a>
-                    <a href="seshpejti.html" class="tab-btn">Se shpejti</a>
-                    <div class="dropdown">
-                        <button class="dropbtn">Llojet e Filmave</button>
-                        <div class="dropdown-content">
-                            <a href="#">Aventure</a>
-                            <a href="#">Komedi</a>
-                            <a href="#">Aksion</a>
-                            <a href="#">Shqiptar</a>
-                            <a href="#">Animuar</a>
-                            <a href="#">Triller</a>
-                            <a href="#">Drame</a>
-                            <a href="#">Familjar</a>
-                            <a href="#">Horror</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="clearfix"></div>
-            <br><br>
+        <p class="section-intro">Histori të ndryshme, një vend për t’i zbuluar.</p>
+      </div>
 
-<div class="box1">
-  <img href src="image/p1.jpg">
-  <p class="tag">Drame</p>
-    <p><a href="thefallout.html" class="p2">The fallout</p></a>
-</div>
+      <div class="movie-grid">
+        <a class="movie-card" href="thefallout.html">
+          <div class="poster-wrap"><img src="image/p1.jpg" alt="Poster i filmit The Fallout" loading="lazy"><span class="poster-tag">Dramë</span></div>
+          <div class="movie-copy"><h3>The Fallout</h3><p>Pas një tragjedie në shkollë, Vada përpiqet të gjejë rrugën përpara dhe të rilidhë jetën me familjen e shoqërinë.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="filmi2.html">
+          <div class="poster-wrap"><img src="image/p2.jpg" alt="Poster i filmit Evil Dead Rise" loading="lazy"><span class="poster-tag">Horror</span></div>
+          <div class="movie-copy"><h3>Evil Dead Rise</h3><p>Një ribashkim familjar kthehet në makth kur një libër i mallkuar zgjon një të keqe të pamëshirshme.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="filmi3.html">
+          <div class="poster-wrap"><img src="image/p3.jpg" alt="Poster i filmit The Immaculate Room" loading="lazy"><span class="poster-tag">Thriller</span></div>
+          <div class="movie-copy"><h3>The Immaculate Room</h3><p>Një çift pranon të kalojë 50 ditë në izolim për një shpërblim të madh — por heshtja vë në provë gjithçka.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="filmi4.html">
+          <div class="poster-wrap"><img src="image/p4.jpg" alt="Poster i filmit Follow Me" loading="lazy"><span class="poster-tag">Thriller</span></div>
+          <div class="movie-copy"><h3>Follow Me</h3><p>Një krijues videosh dhe miqtë e tij udhëtojnë për një sfidë ekstreme që shpejt del jashtë kontrollit.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="filmi5.html">
+          <div class="poster-wrap"><img src="image/p5.jpg" alt="Poster i filmit Now You See Me 2" loading="lazy"><span class="poster-tag">Aksion</span></div>
+          <div class="movie-copy"><h3>Now You See Me 2</h3><p>Katër Kalorësit rikthehen me marifete të reja dhe një grabitje që kërkon më shumë se një truk të mirë.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="filmi6.html">
+          <div class="poster-wrap"><img src="image/p6.jpg" alt="Poster i filmit My Spy" loading="lazy"><span class="poster-tag">Komedi</span></div>
+          <div class="movie-copy"><h3>My Spy</h3><p>Një agjent i CIA-s zbulon se mbulimi i tij mund të prishet nga një vajzë nëntëvjeçare shumë e zgjuar.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="filmi7.html">
+          <div class="poster-wrap"><img src="image/p7.jpg" alt="Poster i filmit Playground" loading="lazy"><span class="poster-tag">Dramë</span></div>
+          <div class="movie-copy"><h3>Playground</h3><p>Nora përpiqet të mbrojë vëllain e saj nga bullizmi, ndërsa kërkon vendin e vet në botën e fëmijëve.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="filmi8.html">
+          <div class="poster-wrap"><img src="image/p8.jpg" alt="Poster i filmit Extraction 2" loading="lazy"><span class="poster-tag">Aksion</span></div>
+          <div class="movie-copy"><h3>Extraction 2</h3><p>Tyler Rake kthehet në një mision shpëtimi ku çdo hap kërkon guxim, përgatitje dhe sakrificë.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="filmi9.html">
+          <div class="poster-wrap"><img src="image/p9.jpg" alt="Poster i filmit The Expendables 3" loading="lazy"><span class="poster-tag">Aksion</span></div>
+          <div class="movie-copy"><h3>The Expendables 3</h3><p>Barney Ross dhe ekipi i tij përballen me një ish-anëtar që tani është kthyer në armikun e tyre më të rrezikshëm.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="filmi10.html">
+          <div class="poster-wrap"><img src="image/p10.jpg" alt="Poster i filmit The Jungle Book" loading="lazy"><span class="poster-tag">Aventurë</span></div>
+          <div class="movie-copy"><h3>The Jungle Book</h3><p>I rritur në xhungël, Mowgli nis një udhëtim të paharrueshëm me miqtë e tij Bagheera dhe Baloo.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="filmi11.html">
+          <div class="poster-wrap"><img src="image/p11.jpg" alt="Poster i filmit The BFG" loading="lazy"><span class="poster-tag">Familjar</span></div>
+          <div class="movie-copy"><h3>The BFG</h3><p>Sophie dhe një gjigant zemërmirë bashkojnë forcat për të ndalur gjigantët që kërcënojnë njerëzit.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="filmi12.html">
+          <div class="poster-wrap"><img src="image/p12.jpg" alt="Poster i filmit Frozen" loading="lazy"><span class="poster-tag">Animuar</span></div>
+          <div class="movie-copy"><h3>Frozen</h3><p>Anna niset në një udhëtim mes dëborës për të gjetur Elsën dhe për të shpëtuar mbretërinë e Arendelle.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="movie-card" href="Aka.html">
+          <div class="poster-wrap"><img src="images/f14.png" alt="Poster i filmit AKA" loading="lazy"><span class="poster-tag">Aksion</span></div>
+          <div class="movie-copy"><h3>AKA</h3><p>Një agjent i infiltruar në botën kriminale përballet me një zgjedhje të vështirë kur lidhet me djalin e shefit.</p><span class="card-link">Shiko filmin <span aria-hidden="true">→</span></span></div>
+        </a>
+      </div>
+    </section>
 
- 
-<div class="box1">
-  <img src="image/p2.jpg">
-  <p class="tag">Drame - Thriller - Horror </p>
-  <p> <a href='filmi2.html'class="p2">Evil Dead Rise</p></a>
-</div>
- 
-<div class="box1">
-  <img src="image/p3.jpg">
-  <p class="tag">Drame - Mister - Thriller</p>
-  <p> <a href='filmi3.html'class="p2">The immaculate rise</p></a>
-</div>
- 
-<div class="box1">
-  <img src="image/p4.jpg">
-    <p class="tag">Aventure - Horror - Thriller</p>
-  <p> <a href='filmi4.html'class="p2">Follow me</p></a>
-</div>
- 
- <div> <p class="des">.</p></div>
- 
-<div class="box1">
-  <img src="image/p5.jpg">
-  <p class="tag">Aksion - Aventure - Komedi</p>
-  <p> <a href='filmi5.html'class="p2">Now you see me 2</p></a>
-</div>
-  
-    
-<div class="box1">
-  <img src="image/p6.jpg">
-  <p class="tag">Aksion - Familjar - Komedi
-  </p>
-  <p> <a href='filmi6.html'class="p2">My spy</p></a>
-</div>
-  
-<div class="box1">
-  <img src="image/p7.jpg">
-  <p class="tag">Drame</p>
-  <p> <a href='filmi7.html'class="p2">Playground</p></a>
-</div>
-  
-<div class="box1">
-  <img src="image/p8.jpg">
-  <p class="tag">Aksion - Thriller</p>
-  <p> <a href="filmi8.html" class="p2">Extraction</p></a>
-</div>
-  
-   <div class="box1">
-  <img src="image/p9.jpg">
-  <p class="tag">Aksion - Aventure - Thriller</p>
- <p> <a href="filmi9.html" class="p2">The Expendables</p></a></div>
-  
-<div class="box1">
-  <img src="image/p10.jpg">
-  <p class="tag">Aventure - Drame - Familjar</p>
-  <p> <a href="filmi10.html" class="p2">The jungle book</p></a>
-</div>
-  
-<div class="box1">
-  <img src="image/p11.jpg">
-  <p class="tag">Animuar</p>
-  <p> <a href="filmi11.html" class="p2">Big friendly Giant</p></a>
-</div>
-  
-<div class="box1">
-  <img src="image/p12.jpg">
-  <p class="tag">Animuar</p>
-  <p><a href="filmi12.html" class="p2">Frozen</p></a>
+    <section class="program-callout section-wrap">
+      <div>
+        <p class="eyebrow">Dhjetor 2026</p>
+        <h2>Një histori e re çdo mbrëmje.</h2>
+        <p>Shiko datat e programit dhe zgjidh filmin që i përshtatet mbrëmjes tënde.</p>
+      </div>
+      <a class="button button-primary" href="seshpejti.html">Shiko programin <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
 
-</div>
-    
-<div class="clearfix">
-  </div> 
-</div>
-</section>
-<section class="ban-2">
-  <img src="image/p15.jpg" width="100%">
-    <div class="content-container-1">
-        <h1 class="title">AKA</h1>
-        <p class="tag">Aksion - Thriller</p>
-        <p><a href='Aka.html' class="p1">AKA</a></p>
-
-        
-
-
-    </div>
-</section>
-</footer>
- 
-  </body>
-  </html>
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span><span>CINEMA<span class="brand-accent">-SB</span></span></a>
+    <p>Histori të mira meritojnë ekran të madh.</p>
+    <span>© Cinema-SB · 2026</span>
+  </footer>
+</body>
+</html>
