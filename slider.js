@@ -1,30 +1,30 @@
-var slideIndex = 1;
-showSlides(slideIndex);
+const slides = [...document.querySelectorAll(".event-slide")];
+const dots = [...document.querySelectorAll(".carousel-dot")];
+const arrowButtons = document.querySelectorAll(".carousel-arrow");
+let activeSlide = 0;
 
-function plusSlides(n) {
-    showSlides(slideIndex += n);
+function showSlide(index) {
+  activeSlide = (index + slides.length) % slides.length;
+
+  slides.forEach((slide, slideIndex) => {
+    slide.hidden = slideIndex !== activeSlide;
+  });
+
+  dots.forEach((dot, dotIndex) => {
+    const isActive = dotIndex === activeSlide;
+    dot.classList.toggle("is-active", isActive);
+    dot.setAttribute("aria-pressed", String(isActive));
+  });
 }
 
-function currentSlide(n) {
-    showSlides(slideIndex = n);
-}
+arrowButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    showSlide(activeSlide + Number(button.dataset.step));
+  });
+});
 
-function showSlides(n) {
-    var i;
-    var slides = document.getElementsByClassName("mySlides");
-    var dots = document.getElementsByClassName("dot");
+dots.forEach((button) => {
+  button.addEventListener("click", () => showSlide(Number(button.dataset.slide)));
+});
 
-    if (n > slides.length) { slideIndex = 1 }
-    if (n < 1) { slideIndex = slides.length }
-
-    for (i = 0; i < slides.length; i++) {
-        slides[i].style.display = "none";
-    }
-
-    for (i = 0; i < dots.length; i++) {
-        dots[i].className = dots[i].className.replace(" active", "");
-    }
-
-    slides[slideIndex - 1].style.display = "block";
-    dots[slideIndex - 1].className += " active";
-}
+showSlide(0);
