@@ -1,36 +1,49 @@
-﻿
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Reserve Movie</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c14">
+  <meta name="description" content="Plotëso formularin demonstrues të rezervimit të CineLume.">
+  <title>Rezervim demonstrues | CineLume</title>
+  <link rel="stylesheet" href="rezervimet.css">
+  <script src="rezervimet.js" defer></script>
 </head>
 <body>
-    <h2>Reserve Movie</h2>
-    <p>Demo only: reservations are not saved.</p>
-    <form onsubmit="return false;">
-        <label for="film">Film:</label>
-        <input type="text" name="film" required>
+  <main class="reservation-page">
+    <a class="back-link" href="index.html">← Kthehu te CineLume</a>
+    <section class="reservation-card" aria-labelledby="reservation-title">
+      <p class="eyebrow">Planifiko vizitën</p>
+      <h1 id="reservation-title">Rezervo vendet</h1>
+      <p class="demo-note">Ky është formular demonstrues. Rezervimet nuk dërgohen dhe nuk ruhen.</p>
+      <form id="reservation-form">
+        <label for="movie">Filmi</label>
+        <select id="movie" name="movie" required>
+          <option value="">Zgjidh filmin</option>
+          <option>The Fallout</option><option>Evil Dead Rise</option><option>The Immaculate Room</option>
+          <option>Follow Me</option><option>Now You See Me 2</option><option>My Spy</option>
+          <option>Playground</option><option>Extraction 2</option><option>The Expendables 3</option>
+          <option>The Jungle Book</option><option>The BFG</option><option>Frozen</option><option>AKA</option>
+        </select>
 
-        <label for="data">Data:</label>
-        <input type="text" name="data" required>
+        <div class="form-row">
+          <div><label for="date">Data e shfaqjes</label><input id="date" name="date" type="date" required></div>
+          <div><label for="seats">Numri i vendeve</label><input id="seats" name="seats" type="number" min="1" max="20" value="1" required></div>
+        </div>
 
-        <label for="numri_vendeve">Numri i vendeve:</label>
-        <input type="text" name="numri_vendeve" required>
+        <label for="name">Emri</label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="Emri yt" required>
 
-        <label for="emri">Emri:</label>
-        <input type="text" name="emri" required>
+        <label for="email">Email-i</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="ti@shembull.com" required>
 
-        <label for="email">Email:</label>
-        <input type="email" name="email" required>
+        <label for="phone">Telefoni</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Numri i telefonit" required>
 
-        <label for="telefoni">Telefoni:</label>
-        <input type="text" name="telefoni" required>
-
-        <button type="submit">Reserve Movie</button>
-    </form>
-    
+        <button type="submit">Vazhdo me rezervimin</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
 </body>
 </html>
