@@ -1,40 +1,35 @@
-﻿
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="admin_dashboard.css">
-    <title>Admin Dashboard</title>
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c14">
+  <title>Paneli demonstrues | CineLume</title>
+  <link rel="stylesheet" href="admin_dashboard.css">
 </head>
 <body>
-    <header>
-        <h1>Admin Dashboard</h1>
-    </header>
-    <nav>
-        <ul>
-            <li><a href="#">Dashboard</a></li>
-            <li><a href="#">Postimet</a></li>
-            <li><a href="#">Users</a></li>
-            <li><a href="#">Settings</a></li>
-        </ul>
-    </nav>
-    <div class="container">
-        <div class="sidebar">
-            <h3>Sidebar</h3>
-            <ul>
-                <li><a href="#">Analize</a></li>
-                <li><a href="#">Mesazhe</a></li>
-            </ul>
-        </div>
-        <div class="main-content">
-            <h2>Welcome to the Admin Dashboard</h2>
-            <p>Frontend demo dashboard. Changes are not saved.</p>
-            <a href="index.html">Logout</a> 
-        </div>
-    </div>
-    <footer>
-    </footer>
+  <header class="admin-header">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span><span>CINE<span class="brand-accent">LUME</span></span></a>
+    <div class="header-actions"><span class="demo-badge">Panel demonstrues</span><a class="site-link" href="index.html">Hap faqen <span aria-hidden="true">↗</span></a></div>
+  </header>
+  <main class="dashboard">
+    <section class="welcome" aria-labelledby="dashboard-title">
+      <p class="eyebrow">Hapësira e administrimit</p>
+      <h1 id="dashboard-title">Përmbledhje</h1>
+      <p>Shkurtore për faqet e projektit CineLume. Ndryshimet në këtë demo nuk ruhen.</p>
+    </section>
+    <section class="quick-actions" aria-label="Shkurtore">
+      <a class="action-card action-primary" href="addmovies.html">
+        <span class="action-icon" aria-hidden="true">＋</span><span class="action-kicker">Katalogu</span><h2>Shto film</h2><p>Hap formularin demonstrues për të plotësuar të dhënat e një filmi.</p><span class="action-link">Hap formularin <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="action-card" href="index.html#film-list">
+        <span class="action-icon" aria-hidden="true">▤</span><span class="action-kicker">Faqja publike</span><h2>Shiko katalogun</h2><p>Hap listën e filmave që shfaqet në faqen kryesore.</p><span class="action-link">Hap katalogun <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="action-card" href="contactform.html">
+        <span class="action-icon" aria-hidden="true">✉</span><span class="action-kicker">Komunikimi</span><h2>Formulari i kontaktit</h2><p>Shiko formularin demonstrues të kontaktit të faqes.</p><span class="action-link">Hap formularin <span aria-hidden="true">→</span></span>
+      </a>
+    </section>
+  </main>
+  <footer class="admin-footer"><span>© CineLume · Panel demonstrues</span><a href="index.html">Kthehu te faqja kryesore</a></footer>
 </body>
 </html>
