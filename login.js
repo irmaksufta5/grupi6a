@@ -1,11 +1,7 @@
-function validation() {
+const loginForm = document.querySelector("#login-form");
+const loginStatus = document.querySelector("#login-status");
 
-    if (document.Formfill.Email.value == "") {
-    document.getElementById("result").innerHTML = "Enter your Email*";
-    return false;
-} else if (document.Formfill.Password.value == "") {
-    document.getElementById("result").innerHTML = "Enter your Password";
-    return false;
-}
-
-}
+loginForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  loginStatus.textContent = "Kjo faqe demonstrimi nuk lidhet me llogari, ndaj hyrja nuk u krye.";
+});

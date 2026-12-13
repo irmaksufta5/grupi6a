@@ -1,37 +1,30 @@
-﻿
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
-    <link rel="stylesheet" href="stiliiloginform.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c14">
+  <title>Hyr | CineLume</title>
+  <link rel="stylesheet" href="stiliiloginform.css">
+  <script src="login.js" defer></script>
 </head>
 <body>
-    <div class="container">
-        <div class="form-box">
-            <form name="Formfill" onsubmit="return validation()">
-                <h2>Login In</h2>
-                <p>Demo only: login is not connected to an account.</p>
-                <p id="result"></p>
-                <div class="input-box">
-                    <i class='bx bxs-envelope'></i>
-                    <input type="email" name="email" placeholder="Email">
-                </div>
-                <div class="input-box">
-                    <i class='bx bxs-lock-alt'></i>
-                    <input type="password" name="password" placeholder="Password">
-                </div>
-                <div class="button">
-                    <input type="submit" class="btn" name="submit" value="Login">
-                </div>
-            </form>
-        </div>
-    </div>
-    
-    
-    
-    <script src="login.js"></script>
+  <main class="auth-page">
+    <a class="brand" href="index.html" aria-label="Kthehu te CineLume"><span class="brand-mark">C</span><span>CINE<span class="brand-accent">LUME</span></span></a>
+    <section class="auth-card" aria-labelledby="auth-title">
+      <p class="eyebrow">Mirë se u ktheve</p>
+      <h1 id="auth-title">Hyr në llogari</h1>
+      <p class="demo-note">Kjo faqe është demonstrim. Hyrja nuk lidhet me llogari.</p>
+      <form id="login-form">
+        <label for="email">Email-i</label>
+        <input id="email" name="email" type="email" placeholder="ti@shembull.com" autocomplete="email" required>
+        <label for="password">Fjalëkalimi</label>
+        <input id="password" name="password" type="password" placeholder="Shkruaj fjalëkalimin" autocomplete="current-password" required>
+        <button class="auth-button" type="submit">Hyr</button>
+        <p class="form-status" id="login-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="auth-switch">Nuk ke llogari? <a href="Registration.html">Regjistrohu</a></p>
+    </section>
+  </main>
 </body>
 </html>
