@@ -1,28 +1,36 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="contactus.css">  
-    <title>Contact Form</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c14">
+  <meta name="description" content="Kontakto ekipin e CineLume për pyetje rreth programit dhe eventeve.">
+  <title>Na kontakto | CineLume</title>
+  <link rel="stylesheet" href="contactus.css">
+  <script src="contact-form.js" defer></script>
 </head>
 <body>
-    <div class="container">
-        <h2>Na kontaktoni</h2>
-        <p>Demo only: messages are not saved.</p>
-        <form onsubmit="return false;">
-            <label for="name">Emri</label>
-            <input type="text" id="name" name="name" placeholder="Emri juaj.." required>
+  <main class="contact-page">
+    <a class="back-link" href="index.html">← Kthehu te CineLume</a>
+    <section class="container" aria-labelledby="contact-title">
+      <p class="eyebrow">Jemi këtu për ty</p>
+      <h1 id="contact-title">Na kontakto</h1>
+      <p class="intro">Na shkruaj për programin, eventet ose një pyetje tjetër.</p>
+      <p class="demo-note">Ky është formular demonstrues. Mesazhet nuk dërgohen dhe nuk ruhen.</p>
+      <form id="contact-form">
+        <label for="name">Emri</label>
+        <input type="text" id="name" name="name" placeholder="Emri yt" autocomplete="name" required>
 
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="Email-i juaj.." required>
+        <label for="email">Email-i</label>
+        <input type="email" id="email" name="email" placeholder="ti@shembull.com" autocomplete="email" required>
 
-            <label for="message">Mesazhi</label>
-            <textarea id="message" name="message" placeholder="Shkruani mesazhin tuaj.." style="height:200px" required></textarea>
+        <label for="message">Mesazhi</label>
+        <textarea id="message" name="message" placeholder="Shkruaj mesazhin tënd…" rows="6" required></textarea>
 
-            <input type="submit" value="DÃ«rgo">
-        </form>
-    </div>
+        <button type="submit">Dërgo mesazhin</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
 </body>
 </html>
-
