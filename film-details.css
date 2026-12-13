@@ -36,6 +36,8 @@ a:focus-visible { outline: 3px solid #ffc45c; outline-offset: 4px; }
 .film-header nav { display: flex; gap: 24px; }
 .film-header nav a { color: var(--muted); font-size: 13px; font-weight: 650; text-decoration: none; }
 .film-header nav a:hover { color: var(--text); }
+.film-header nav .film-nav-cta { padding: 7px 12px; border: 1px solid rgba(255, 90, 110, .5); border-radius: 999px; color: #ff9aa6; }
+.film-header nav .film-nav-cta:hover { background: rgba(255, 90, 110, .12); }
 .film-main { width: min(1120px, calc(100% - 48px)); margin: auto; padding: 64px 0; }
 .film-detail { display: grid; grid-template-columns: minmax(240px, .75fr) minmax(0, 1.25fr); align-items: center; gap: clamp(36px, 8vw, 100px); }
 .film-poster { max-width: 390px; margin: 0; padding: 11px; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.035); box-shadow: 0 28px 70px rgba(0,0,0,.38); }
