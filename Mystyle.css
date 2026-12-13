@@ -171,6 +171,30 @@ a:focus-visible { outline: 3px solid #ffc45c; outline-offset: 4px; }
 .section-heading .eyebrow { margin-bottom: 5px; }
 .section-heading h2, .program-callout h2 { margin: 0; font-size: clamp(30px, 4vw, 42px); letter-spacing: -.04em; }
 .section-intro { max-width: 320px; margin: 0 0 5px; color: var(--muted); font-size: 14px; }
+.catalog-tools {
+  margin: 0 0 22px;
+  display: grid;
+  grid-template-columns: auto minmax(180px, 1fr) auto minmax(170px, .65fr) auto;
+  align-items: center;
+  gap: 12px;
+}
+.catalog-tools label { color: var(--muted); font-size: 12px; font-weight: 700; }
+.catalog-search, .catalog-filter {
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 13px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+}
+.catalog-search::placeholder { color: #8993a5; }
+.catalog-search:focus-visible, .catalog-filter:focus-visible { outline: 3px solid #ffc45c; outline-offset: 3px; }
+.catalog-count { margin: 0; color: var(--muted); font-size: 12px; white-space: nowrap; }
+.movie-card[hidden] { display: none; }
+.catalog-empty { grid-column: 1 / -1; margin: 0; padding: 32px 20px; border: 1px dashed var(--line); border-radius: 14px; color: var(--muted); text-align: center; }
 .movie-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
 .movie-card {
   overflow: hidden;
@@ -227,6 +251,8 @@ a:focus-visible { outline: 3px solid #ffc45c; outline-offset: 4px; }
 @media (max-width: 900px) {
   .movie-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .hero-art { right: 7vw; opacity: .8; }
+  .catalog-tools { grid-template-columns: auto minmax(150px, 1fr) auto minmax(140px, .8fr); }
+  .catalog-count { grid-column: 2 / -1; }
 }
 @media (max-width: 650px) {
   .site-header { padding: 16px 20px; align-items: flex-start; flex-direction: column; gap: 14px; }
@@ -242,6 +268,9 @@ a:focus-visible { outline: 3px solid #ffc45c; outline-offset: 4px; }
   .section-wrap { width: min(100% - 32px, 520px); }
   .catalog { padding-top: 48px; padding-bottom: 48px; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .catalog-tools { grid-template-columns: 1fr; gap: 7px; }
+  .catalog-tools label { margin-top: 5px; }
+  .catalog-count { grid-column: auto; margin-top: 3px; }
   .movie-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .movie-copy { min-height: 186px; padding: 12px; }
   .movie-copy h3 { font-size: 15px; }

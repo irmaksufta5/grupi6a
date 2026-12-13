@@ -51,6 +51,24 @@
         <p class="section-intro">Histori të ndryshme, një vend për t’i zbuluar.</p>
       </div>
 
+      <div class="catalog-tools" role="search" aria-label="Kërko në katalogun e filmave">
+        <label class="catalog-search-label" for="movie-search">Kërko film</label>
+        <input id="movie-search" class="catalog-search" type="search" placeholder="Shkruaj titullin ose zhanrin…" autocomplete="off">
+        <label class="catalog-filter-label" for="genre-filter">Zhanri</label>
+        <select id="genre-filter" class="catalog-filter">
+          <option value="all">Të gjithë zhanret</option>
+          <option value="dramë">Dramë</option>
+          <option value="horror">Horror</option>
+          <option value="thriller">Thriller</option>
+          <option value="aksion">Aksion</option>
+          <option value="komedi">Komedi</option>
+          <option value="aventurë">Aventurë</option>
+          <option value="familjar">Familjar</option>
+          <option value="animuar">Animuar</option>
+        </select>
+        <p class="catalog-count" id="catalog-count" aria-live="polite"></p>
+      </div>
+
       <div class="movie-grid">
         <a class="movie-card" href="thefallout.html">
           <div class="poster-wrap"><img src="image/p1.jpg" alt="Poster i filmit The Fallout" loading="lazy"><span class="poster-tag">Dramë</span></div>
@@ -122,5 +140,6 @@
     <p>Histori të mira meritojnë ekran të madh.</p>
     <span>© CineLume · 2026</span>
   </footer>
+  <script src="movie-catalog.js" defer></script>
 </body>
 </html>
