@@ -82,7 +82,7 @@ a:focus-visible { outline: 3px solid #ffc45c; outline-offset: 4px; }
   background:
     linear-gradient(90deg, rgba(9, 12, 20, .98) 0%, rgba(9, 12, 20, .86) 42%, rgba(9, 12, 20, .18) 100%),
     linear-gradient(0deg, var(--page), transparent 35%),
-    url("image/f1.jpg") center 35% / cover no-repeat;
+    url("../image/f1.jpg") center 35% / cover no-repeat;
 }
 .hero-content { max-width: 620px; position: relative; z-index: 1; }
 .eyebrow {
