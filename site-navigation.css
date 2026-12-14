@@ -22,8 +22,9 @@
 .site-header .brand-mark {
   width: 35px;
   height: 35px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 11px;
   background: #ff5a6e;
   color: #16090d;
