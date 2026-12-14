@@ -65,3 +65,8 @@ button {
 }
 button:hover { background: #ff7485; }
 .form-status { min-height: 1.6em; margin: 3px 0 0; color: #ffb1bb; font-size: 13px; }
+@media (max-width: 600px) {
+  .contact-page { width: min(100% - 24px, 620px); padding-top: 22px; }
+  .container { margin-top: 18px; }
+  .container textarea { min-height: 120px; }
+}

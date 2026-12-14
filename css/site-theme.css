@@ -49,6 +49,17 @@ button:not(.carousel-arrow):not(.carousel-dot) {
   cursor: pointer;
 }
 button:not(.carousel-arrow):not(.carousel-dot):hover { background-color: #ff7485; }
+.password-field .password-toggle {
+  min-height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: transparent;
+  color: #ff9aa6;
+  font-size: 12px;
+  font-weight: 650;
+}
+.password-field .password-toggle:hover { background: rgba(255, 90, 110, .12); }
 ::selection { background: rgba(255, 90, 110, .32); color: var(--text); }
 
 @media (prefers-reduced-motion: reduce) {
