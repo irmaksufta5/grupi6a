@@ -6,22 +6,22 @@
   <meta name="theme-color" content="#090c14">
   <meta name="description" content="Zbulo filma për çdo mbrëmje në CineLume.">
   <title>CineLume | Filma për çdo mbrëmje</title>
-  <link rel="stylesheet" href="Mystyle.css">
+  <link rel="stylesheet" href="css/Mystyle.css">
+  <link rel="stylesheet" href="css/site-navigation.css">
+  <link rel="stylesheet" href="css/site-theme.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="CineLume, faqja kryesore">
-      <span class="brand-mark">C</span>
-      <span>CINE<span class="brand-accent">LUME</span></span>
-    </a>
-    <nav class="site-nav" aria-label="Navigimi kryesor">
-      <a class="active" href="index.html">Filmat</a>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="CineLume, faqja kryesore"><span class="brand-mark">C</span><span>CINE<span class="brand-accent">LUME</span></span></a>
+  <nav class="site-nav" aria-label="Navigimi kryesor">
+      <a class="active" href="index.html" aria-current="page">Filmat</a>
       <a href="seshpejti.html">Programi 2026</a>
       <a href="evente.html">Eventet</a>
       <a href="AboutUS.html">Rreth nesh</a>
       <a class="nav-cta" href="contactform.html">Na kontakto</a>
-    </nav>
-  </header>
+      <a href="login.html">Hyr</a>
+  </nav>
+</header>
 
   <main>
     <section class="hero">
@@ -49,6 +49,24 @@
           <h2>Gjej filmin tënd</h2>
         </div>
         <p class="section-intro">Histori të ndryshme, një vend për t’i zbuluar.</p>
+      </div>
+
+      <div class="catalog-tools" role="search" aria-label="Kërko në katalogun e filmave">
+        <label class="catalog-search-label" for="movie-search">Kërko film</label>
+        <input id="movie-search" class="catalog-search" type="search" placeholder="Shkruaj titullin ose zhanrin…" autocomplete="off">
+        <label class="catalog-filter-label" for="genre-filter">Zhanri</label>
+        <select id="genre-filter" class="catalog-filter">
+          <option value="all">Të gjithë zhanret</option>
+          <option value="dramë">Dramë</option>
+          <option value="horror">Horror</option>
+          <option value="thriller">Thriller</option>
+          <option value="aksion">Aksion</option>
+          <option value="komedi">Komedi</option>
+          <option value="aventurë">Aventurë</option>
+          <option value="familjar">Familjar</option>
+          <option value="animuar">Animuar</option>
+        </select>
+        <p class="catalog-count" id="catalog-count" aria-live="polite"></p>
       </div>
 
       <div class="movie-grid">
@@ -122,5 +140,6 @@
     <p>Histori të mira meritojnë ekran të madh.</p>
     <span>© CineLume · 2026</span>
   </footer>
+  <script src="js/movie-catalog.js" defer></script>
 </body>
 </html>

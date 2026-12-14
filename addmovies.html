@@ -1,32 +1,51 @@
-﻿
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ADD Movies</title>
-    <link rel="stylesheet" type="text/css" href="addmovies.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c14">
+  <title>Shto film | CineLume</title>
+  <link rel="stylesheet" href="css/addmovies.css">
+  <script src="js/addmovies.js" defer></script>
+  <link rel="stylesheet" href="css/site-navigation.css">
+  <link rel="stylesheet" href="css/site-theme.css">
 </head>
 <body>
-    <h2>Add Movies</h2>
-    <p>Demo only: movies are not saved.</p>
-    <form onsubmit="return false;">
-        <label for="title">Titulli:</label>
-        <input type="text" name="title" required><br>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="CineLume, faqja kryesore"><span class="brand-mark">C</span><span>CINE<span class="brand-accent">LUME</span></span></a>
+  <nav class="site-nav" aria-label="Navigimi kryesor">
+      <a href="index.html">Filmat</a>
+      <a href="seshpejti.html">Programi 2026</a>
+      <a href="evente.html">Eventet</a>
+      <a href="AboutUS.html">Rreth nesh</a>
+      <a class="nav-cta" href="contactform.html">Na kontakto</a>
+      <a href="login.html">Hyr</a>
+  </nav>
+</header>
+  <main class="admin-page">
+    <a class="back-link" href="admin_dashboard.html">← Kthehu te paneli</a>
+    <section class="form-card" aria-labelledby="form-title">
+      <p class="eyebrow">Menaxhimi i katalogut</p>
+      <h1 id="form-title">Shto një film</h1>
+      <p class="demo-note">Kjo faqe është demonstrim. Filmat nuk ruhen në katalog.</p>
+      <form id="movie-form">
+        <label for="title">Titulli i filmit</label>
+        <input id="title" name="title" type="text" placeholder="p.sh. The Fallout" autocomplete="off" required>
 
-        <label for="description">PÃ«rshkrimi:</label>
-        <textarea name="description" rows="4" required></textarea><br>
+        <label for="description">Përshkrimi</label>
+        <textarea id="description" name="description" rows="4" placeholder="Shkruaj një përmbledhje të shkurtër…" required></textarea>
 
-        <label for="release_date">Data e lÃ«shimit:</label>
-        <input type="date" name="release_date" required><br>
+        <div class="form-row">
+          <div><label for="release-date">Data e publikimit</label><input id="release-date" name="release_date" type="date" required></div>
+          <div><label for="genre">Zhanri</label><select id="genre" name="genre" required><option value="">Zgjidh zhanrin</option><option>Dramë</option><option>Horror</option><option>Thriller</option><option>Aksion</option><option>Komedi</option><option>Aventurë</option><option>Familjar</option><option>Animuar</option></select></div>
+        </div>
 
-        <label for="genre">Zhanri:</label>
-        <input type="text" name="genre" required><br>
-
-        <label for="duration">Kohezgjatja (minuta):</label>
-        <input type="number" name="duration" required><br>
-
-        <button type="submit">Shto Filmin</button>
-    </form>
+        <label for="duration">Kohëzgjatja (minuta)</label>
+        <input id="duration" name="duration" type="number" min="1" max="600" step="1" placeholder="p.sh. 110" required>
+        <button type="submit">Shto filmin</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
 </body>
 </html>

@@ -1,48 +1,39 @@
-﻿<html>
-  <head>
-    <link rel="stylesheet" type="text/css" href="missing.css"/>
-  </head>
-  <body> 
-
-  <div  class="fillimi">
-  <div class="box3">
-<a><img src="image/p17.jpg" alt="Movie poster"></a></div>
-
-<div class="bg">
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c14">
+  <meta name="description" content="Nis rezervimin demonstrues të vendeve në CineLume.">
+  <title>Rezervo vendet | CineLume</title>
+  <link rel="stylesheet" href="css/missing.css">
+  <link rel="stylesheet" href="css/site-navigation.css">
+  <link rel="stylesheet" href="css/site-theme.css">
 </head>
 <body>
-<div class="Rezervimi">
-  <h1 style="color:#0086d0;">Rezervoni nje bilete</h1>
-  <p>Demo only: reservations are not saved.</p>
-
-  <label for="movie">Film:</label>
-  <br>
-  <input type="text" id="movie" name="movie" required>
-  <br>
-
-  <label for="date">Data:</label>
-  <br>
-  <input type="date" id="date" name="date" required>
-  <br>
-
-  <label for="seats">Numri i vendeve:</label><br>
-  <input type="number" id="seats" name="seats" required>
-<br>
-
-  <label for="name">Emri:</label><br>
-  <input type="text" id="name" name="name" required>
-<br>
-
-  <label for="email">Email:</label><br>
-  <input type="email" id="email" name="email" required>
-<br>
-
-  <label for="phone">Telefoni:</label><br>
-  <input type="tel" id="phone" name="phone" required>
-<br>
-
-  <button type="button" disabled>Rezervo tani</button>
-  </div>
-
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="CineLume, faqja kryesore"><span class="brand-mark">C</span><span>CINE<span class="brand-accent">LUME</span></span></a>
+  <nav class="site-nav" aria-label="Navigimi kryesor">
+      <a href="index.html">Filmat</a>
+      <a href="seshpejti.html">Programi 2026</a>
+      <a href="evente.html">Eventet</a>
+      <a href="AboutUS.html">Rreth nesh</a>
+      <a class="nav-cta" href="contactform.html">Na kontakto</a>
+      <a href="login.html">Hyr</a>
+  </nav>
+</header>
+  <main class="booking-intro">
+    <section class="booking-card" aria-labelledby="booking-title">
+      <p class="eyebrow">Mbrëmja jote fillon këtu</p>
+      <h1 id="booking-title">Zgjidh vendet për filmin tënd të radhës.</h1>
+      <p>Shiko programin e shfaqjeve dhe plotëso formularin demonstrues të rezervimit.</p>
+      <div class="booking-actions">
+        <a class="button button-primary" href="rezervimet.html">Hap formularin e rezervimit <span aria-hidden="true">→</span></a>
+        <a class="button button-secondary" href="seshpejti.html">Shiko programin</a>
+      </div>
+      <p class="demo-note">Rezervimet në këtë faqe demonstrimi nuk dërgohen dhe nuk ruhen.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© CineLume · 2026</span><a href="index.html">Kthehu te faqja kryesore</a></footer>
 </body>
 </html>
